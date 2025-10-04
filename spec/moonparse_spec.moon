@@ -31,6 +31,26 @@ world]]
 a + c
 ]]
 
+  it "parses operators", ->
+    assert.same {
+    }, parse [[
+a * b
+a / b
+a - b
+a + b
+a % b
+a ^ b
+a and b
+a or b
+b ando c
+
+a .. b
+a >= b
+a <= b
+a ~= b
+a == b
+]]
+
   it "parses parens", ->
     assert.same {
       {

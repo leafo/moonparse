@@ -5,7 +5,23 @@ import parse from require "moonparse"
 old = require "moonscript.parse"
 
 code = [[
-k + (a - zeta)
+a * b
+a / b
+a - b
+a + b
+a % b
+a ^ b
+a and b
+a or b
+b ando c
+
+a .. b
+a >= b
+a <= b
+a ~= b
+a == b
+
+-- a != b
 ]]
 
 -- one.hello world, foo + bar, boba cat

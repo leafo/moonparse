@@ -138,7 +138,11 @@ print build_grammar {
 
   number: simple "number", S"0-9"^1
 
-  op: _ * str(S"-+")
+  op: _ * str(S"+\\-*/%^" + V"word_op" + S"<>")
+  word_op: P"or" * -alpha_num +
+    P"and" * -alpha_num +
+    P"<=" + P">=" + P"~=" + P"!=" + P"==" + P".."
+
   exp: capture "exp", V"value" * (V"op" * V"value")^0, "flatten_last()"
   exp_list: V"exp" * (sym"," * V"exp")^0
   parens: sym"(" * capture "parens", V"exp" * sym")"

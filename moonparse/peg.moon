@@ -124,7 +124,7 @@ class Identifier extends Node
 
 class Capture extends Node
   new: (@val) =>
-  __tostring: => "< #{@val} >"
+  __tostring: => "( < #{@val} > )"
 
 -- TODO: escape -
 class Set extends Node

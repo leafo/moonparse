@@ -1,0 +1,3 @@
+
+# the space will be lost when [abc] fails
+test <- [ \t] < [abc] / "yeah" >
